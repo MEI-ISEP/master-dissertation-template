@@ -70,6 +70,10 @@ Make sure you have the following tools installed: **pdflatex**, **makeglossaries
 
 `make` builds both documents; use `make main.pdf` or `make prepd.pdf` for just one.
 
+## Word templates
+
+`MEI_Template_Dissertacao.dotx` and `MEI_Template_PREPD.dotx` are Word versions of the dissertation and of the PREPD report, with the same structure, supervisor/company advisor fields and IEEE numeric references. In Word, open the template and update the table of contents and the lists (right-click, Update Field) after editing.
+
 ## Changing the title page logos
 
 The ISEP and UTP logos are defined by `\titlelogos` in `mei-style.cls`. To use different ones, add to `main.tex`:
